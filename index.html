@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEM Specialist & Google Ads Expert | Умный перформанс-маркетинг</title>
+    <meta name="description"
+        content="Профессиональная настройка и масштабирование Google Ads на основе сквозной аналитики и ROI. Индивидуальный подход от сертифицированного SEM-эксперта.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- STICKY HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="header-logo">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="18" cy="18" r="18" fill="var(--color-rust)" />
+                    <path d="M12 24V12H15L19 18L23 12H26V24H23V16.5L19.5 21H18.5L15 16.5V24H12Z"
+                        fill="var(--color-bg)" />
+                </svg>
+                <span>SEM.LAB</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#services" class="nav-link">Услуги</a>
+                <a href="#philosophy" class="nav-link">Философия</a>
+                <a href="#calculator" class="nav-link">Калькулятор</a>
+                <a href="#cases" class="nav-link">Кейсы</a>
+                <a href="#about" class="nav-link">Обо мне</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-primary btn-pill">Бесплатный аудит</a>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text-wrap">
+                    <h1 class="hero-title">
+                        Умный Google Ads.<br>
+                        <span>Качественный рост</span><br>
+                        вашего бизнеса.
+                    </h1>
+                    <p class="hero-subtitle">
+                        Откажитесь от пустых кликов. Я настраиваю контекстную рекламу на основе окупаемости,
+                        маржинальности продуктов и сквозной бизнес-аналитики.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#contact" class="btn btn-primary btn-large btn-pill">Начать проект</a>
+                        <a href="#calculator" class="btn btn-outline btn-large btn-pill">Рассчитать ROI</a>
+                    </div>
+                </div>
+
+                <!-- Live Dynamic Ads Dashboard Mockup -->
+                <div class="hero-dashboard-container">
+                    <div class="dashboard-mockup">
+                        <div class="dashboard-header">
+                            <div class="db-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="db-title">Google Ads Live Performance</div>
+                            <div class="db-status-badge">
+                                <span class="pulse-indicator"></span> Live Feed
+                            </div>
+                        </div>
+                        <div class="dashboard-stats">
+                            <div class="db-stat-card">
+                                <div class="stat-label">Конверсии<br><br></div>
+                                <div class="stat-value" id="hero-stat-conversions">1,248</div>
+                                <div class="stat-change positive">+240%</div>
+                            </div>
+                            <div class="db-stat-card">
+                                <div class="stat-label">Стоимость лида</div>
+                                <div class="stat-value" id="hero-stat-cpl">6,2 €</div>
+                                <div class="stat-change negative">-45%</div>
+                            </div>
+                            <div class="db-stat-card">
+                                <div class="stat-label">Окупаемость (ROAS)</div>
+                                <div class="stat-value" id="hero-stat-roas">420%</div>
+                                <div class="stat-change positive">+180%</div>
+                            </div>
+                        </div>
+                        <div class="dashboard-chart-wrap">
+                            <svg class="db-chart" viewBox="0 0 500 150">
+                                <!-- Background grid -->
+                                <line x1="0" y1="30" x2="500" y2="30" stroke="var(--color-sand)" stroke-dasharray="4" />
+                                <line x1="0" y1="75" x2="500" y2="75" stroke="var(--color-sand)" stroke-dasharray="4" />
+                                <line x1="0" y1="120" x2="500" y2="120" stroke="var(--color-sand)"
+                                    stroke-dasharray="4" />
+                                <!-- The performance curve line -->
+                                <path class="chart-line-bg" d="M 0 140 Q 80 120 150 90 T 300 40 T 450 15 L 500 10"
+                                    fill="none" stroke="rgba(61, 139, 122, 0.15)" stroke-width="6"
+                                    stroke-linecap="round" />
+                                <path id="chart-path" class="chart-line"
+                                    d="M 0 140 Q 80 120 150 90 T 300 40 T 450 15 L 500 10" fill="none"
+                                    stroke="var(--color-sage)" stroke-width="4" stroke-linecap="round" />
+                                <!-- Interactive markers -->
+                                <circle cx="300" cy="40" r="6" fill="var(--color-sage)" />
+                                <circle cx="450" cy="15" r="6" fill="var(--color-rust)" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Niche Badges selector -->
+            <div class="container hero-badges-container">
+                <p class="badges-title">Специализация и опыт:</p>
+                <div class="badges-grid">
+                    <button class="badge-pill active" data-target="ecommerce">
+                        <span class="badge-icon">🛍️</span> E-Commerce
+                    </button>
+                    <button class="badge-pill" data-target="saas">
+                        <span class="badge-icon">💻</span> SaaS & IT
+                    </button>
+                    <button class="badge-pill" data-target="realestate">
+                        <span class="badge-icon">🏢</span> Местные услуг
+                    </button>
+                    <button class="badge-pill" data-target="b2b">
+                        <span class="badge-icon">🤝</span> B2B Услуги
+                    </button>
+                </div>
+                <div class="badge-content-box" id="badge-content-box">
+                    <strong>E-Commerce:</strong> Увеличиваю продажи в интернет-магазинах с помощью Performance Max и
+                    торговых кампаний. Настройка отслеживания чистой прибыли и рентабельности инвестиций в рекламу
+                    (ROAS).
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-intro">
+                    <h2 class="section-title">Профессиональный SEM инструментарий</h2>
+                    <p class="section-subtitle">Полный спектр услуг по контекстной рекламе в Google Ads для достижения
+                        ваших бизнес-целей.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card rust-accent">
+                        <div class="service-icon-wrap">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"
+                                    stroke="var(--color-rust)" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M21 21L16.65 16.65" stroke="var(--color-rust)" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M8 11H14" stroke="var(--color-rust)" stroke-width="1.5"
+                                    stroke-linecap="round" />
+                                <path d="M11 8V14" stroke="var(--color-rust)" stroke-width="1.5"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <h3>Поисковая реклама</h3>
+                        <p>Точное попадание в горячий спрос. Подбор максимально релевантных ключевых слов, написание
+                            конвертящих объявлений и оптимизация ставок для минимизации стоимости клика.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card sage-accent">
+                        <div class="service-icon-wrap">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="3" width="18" height="18" rx="2" stroke="var(--color-sage)"
+                                    stroke-width="2" />
+                                <path d="M7 14L10 10L14 13L17 7" stroke="var(--color-sage)" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <circle cx="17" cy="7" r="1.5" fill="var(--color-sage)" />
+                            </svg>
+                        </div>
+                        <h3>Performance Max & Shopping</h3>
+                        <p>Умные торговые кампании для E-commerce. Синхронизация товарного фида Merchant Center,
+                            настройка динамического ремаркетинга и ИИ-алгоритмов Google для роста чека.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card gold-accent">
+                        <div class="service-icon-wrap">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 4H20V12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12V4Z"
+                                    stroke="var(--color-gold)" stroke-width="2" stroke-linejoin="round" />
+                                <path d="M9 10L11 12L15 8" stroke="var(--color-gold)" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Аудит & Аналитика</h3>
+                        <p>Глубокий технический аудит действующих рекламных кампаний. Обнаружение «слива» бюджета,
+                            правильная настройка GA4, Google Tag Manager и систем коллтрекинга.</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card blue-accent">
+                        <div class="service-icon-wrap">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="var(--color-blue)" stroke-width="2"
+                                    stroke-linejoin="round" />
+                                <path d="M2 17L12 22L22 17" stroke="var(--color-blue)" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M2 12L12 17L22 12" stroke="var(--color-blue)" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Ремаркетинг & КМС</h3>
+                        <p>Возврат пользователей, посетивших ваш сайт, но не совершивших покупку. Разработка
+                            персонализированных баннеров и сценариев прогрева в контекстно-медийной сети.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHILOSOPHY / PILLARS SECTION -->
+        <section class="philosophy" id="philosophy">
+            <div class="container">
+                <div class="section-intro">
+                    <h2 class="section-title">Три столпа эффективности</h2>
+                    <p class="section-subtitle">Методология, которая отличает системный подход к SEM от хаотичного
+                        тестирования гипотез.</p>
+                </div>
+
+                <!-- Overlapping Interlocking Circles/Cards Design -->
+                <div class="pillars-container">
+                    <div class="pillar-card p-mustard">
+                        <div class="pillar-num">01</div>
+                        <h3 class="pillar-title">Сквозная аналитика</h3>
+                        <p class="pillar-text">
+                            Я не ориентируюсь только на CTR или клики. Успех рекламной кампании измеряется окупаемостью
+                            инвестиций (ROI), стоимостью привлеченного клиента (CAC) и пожизненной ценностью
+                            пользователя (LTV). Каждый вложенный евро должен приносить прибыль.
+                        </p>
+                        <div class="pillar-badge">Data-Driven</div>
+                    </div>
+
+                    <div class="pillar-card p-rust">
+                        <div class="pillar-num">02</div>
+                        <h3 class="pillar-title">Коррекция ИИ</h3>
+                        <p class="pillar-text">
+                            Google Ads полностью перешел на автостратегии на базе искусственного интеллекта. Но ИИ
+                            бесполезен без точных сигналов. Моя задача — обучать алгоритмы Google отправкой правильных
+                            конверсий и ценностей, избегая переобучения.
+                        </p>
+                        <div class="pillar-badge">Smart Auto-Bidding</div>
+                    </div>
+
+                    <div class="pillar-card p-sage">
+                        <div class="pillar-num">03</div>
+                        <h3 class="pillar-title">A/B Тестирование</h3>
+                        <p class="pillar-text">
+                            Постоянные тесты гипотез. Я непрерывно тестирую новые заголовки, графические креативы в КМС,
+                            офферы на посадочных страницах и структуры кампаний, чтобы находить связки с наименьшей
+                            ценой лида.
+                        </p>
+                        <div class="pillar-badge">Continuous Growth</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROI CALCULATOR SECTION -->
+        <section class="calculator-section" id="calculator">
+            <div class="container calculator-wrapper">
+                <div class="calc-intro">
+                    <span class="calc-badge">Считаем прибыль</span>
+                    <h2>Интерактивный калькулятор окупаемости</h2>
+                    <p>
+                        Узнайте примерный потенциал оптимизации вашего маркетинга. Укажите текущие параметры рекламного
+                        бюджета и конверсии, чтобы увидеть, как улучшение показателей повлияет на ваш бизнес.
+                    </p>
+                    <div class="calc-formula-graphic">
+                        <div class="formula-node">Бюджет</div>
+                        <div class="formula-operator">+</div>
+                        <div class="formula-node color-s">Конверсия</div>
+                        <div class="formula-operator">=</div>
+                        <div class="formula-node color-r">Чистый ROI</div>
+                    </div>
+                </div>
+
+                <div class="calc-box">
+                    <div class="calc-inputs">
+                        <!-- Input 1 -->
+                        <div class="input-group">
+                            <div class="input-labels">
+                                <span class="input-name">Ежемесячный рекламный бюджет</span>
+                                <span class="input-val-display" id="display-budget">2,500 €</span>
+                            </div>
+                            <input type="range" id="range-budget" min="500" max="10000" step="100" value="2500">
+                            <div class="range-limits">
+                                <span>500 €</span>
+                                <span>10k €</span>
+                            </div>
+                        </div>
+
+                        <!-- Input 2 -->
+                        <div class="input-group">
+                            <div class="input-labels">
+                                <span class="input-name">Текущая конверсия сайта в лид</span>
+                                <span class="input-val-display" id="display-conversion">1.2%</span>
+                            </div>
+                            <input type="range" id="range-conversion" min="0.2" max="5.0" step="0.1" value="1.2">
+                            <div class="range-limits">
+                                <span>0.2%</span>
+                                <span>5.0%</span>
+                            </div>
+                        </div>
+
+                        <!-- Input 3 -->
+                        <div class="input-group">
+                            <div class="input-labels">
+                                <span class="input-name">Средний чек сделки / услуги</span>
+                                <span class="input-val-display" id="display-ticket">150 €</span>
+                            </div>
+                            <input type="range" id="range-ticket" min="20" max="1500" step="10" value="150">
+                            <div class="range-limits">
+                                <span>20 €</span>
+                                <span>1.5k €</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calc-outputs">
+                        <div class="output-header">Прогноз результатов после оптимизации</div>
+
+                        <div class="output-grid">
+                            <div class="output-card">
+                                <div class="out-label">Конверсии (Лиды) / мес.</div>
+                                <div class="out-val-wrap">
+                                    <span class="out-old" id="calc-old-leads">40</span>
+                                    <span class="out-arrow">➔</span>
+                                    <span class="out-new" id="calc-new-leads">87</span>
+                                </div>
+                                <div class="out-note">Прирост лидов: +110%</div>
+                            </div>
+
+                            <div class="output-card">
+                                <div class="out-label">Примерная стоимость лида (CPA)</div>
+                                <div class="out-val-wrap">
+                                    <span class="out-old" id="calc-old-cpa">63 €</span>
+                                    <span class="out-arrow">➔</span>
+                                    <span class="out-new" id="calc-new-cpa">29 €</span>
+                                </div>
+                                <div class="out-note highlight-green">Снижение стоимости лида: -52%</div>
+                            </div>
+                        </div>
+
+                        <div class="revenue-banner">
+                            <div class="rev-label">Прогнозируемая выручка / мес.</div>
+                            <div class="rev-val" id="calc-projected-revenue">3,654 €</div>
+                            <p class="rev-desc">На основе улучшения CTR, оптимизации ключевых фраз и повышения конверсии
+                                целевых страниц.</p>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary btn-full btn-pill">Получить пошаговый план роста</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST BANNER / MARQUEE -->
+        <section class="marquee-section">
+            <div class="marquee-wrapper">
+                <div class="marquee-track">
+                    <span>GOOGLE ADS PARTNER</span>
+                    <span>✦</span>
+                    <span>DATA-DRIVEN MARKETING</span>
+                    <span>✦</span>
+                    <span>СКВОЗНАЯ АНАЛИТИКА GA4</span>
+                    <span>✦</span>
+                    <span>ОКУПАЕМОСТЬ ROI</span>
+                    <span>✦</span>
+                    <span>A/B ТЕСТИРОВАНИЕ</span>
+                    <span>✦</span>
+                    <span>PERFORMANCE MAX EXPERT</span>
+                    <span>✦</span>
+                    <span>GOOGLE ADS PARTNER</span>
+                    <span>✦</span>
+                    <span>DATA-DRIVEN MARKETING</span>
+                    <span>✦</span>
+                    <span>СКВОЗНАЯ АНАЛИТИКА GA4</span>
+                    <span>✦</span>
+                    <span>ОКУПАЕМОСТЬ ROI</span>
+                    <span>✦</span>
+                    <span>A/B ТЕСТИРОВАНИЕ</span>
+                    <span>✦</span>
+                    <span>PERFORMANCE MAX EXPERT</span>
+                    <span>✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CASES / CASE STUDIES SECTION -->
+        <section class="cases" id="cases">
+            <div class="container">
+                <div class="section-intro">
+                    <h2 class="section-title">Истории роста в цифрах</h2>
+                    <p class="section-subtitle">Реальные кейсы масштабирования бизнеса с помощью профессиональной
+                        настройки контекстной рекламы.</p>
+                </div>
+
+                <div class="cases-tabs">
+                    <button class="tab-btn active" data-filter="all">Все проекты</button>
+                    <button class="tab-btn" data-filter="ecom">E-commerce</button>
+                    <button class="tab-btn" data-filter="services">Услуги & B2B</button>
+                </div>
+
+                <div class="cases-grid">
+                    <!-- Case 1 -->
+                    <div class="case-card" data-category="ecom">
+                        <div class="case-header">
+                            <span class="case-tag">E-commerce</span>
+                            <span class="case-client">Интернет-магазин мебели</span>
+                        </div>
+                        <h3 class="case-title">Снижение CPL в 2.4 раза и масштабирование выручки</h3>
+                        <div class="case-metrics">
+                            <div class="metric">
+                                <div class="m-val">-58%</div>
+                                <div class="m-lbl">Стоимость лида</div>
+                            </div>
+                            <div class="metric">
+                                <div class="m-val">+185%</div>
+                                <div class="m-lbl">Продажи из Google</div>
+                            </div>
+                            <div class="metric">
+                                <div class="m-val">410%</div>
+                                <div class="m-lbl">ROAS рекламы</div>
+                            </div>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>Проблема:</strong> Предыдущий подрядчик использовал только ручные кампании, что
+                                приводило к выгоранию аудитории и росту CPL.</p>
+                            <p><strong>Решение:</strong> Пересобрали структуру, внедрили Performance Max с передачей
+                                динамической ценности конверсий в Google Ads, подключили ремаркетинг с динамическими
+                                товарными фидами.</p>
+                        </div>
+                    </div>
+
+                    <!-- Case 2 -->
+                    <div class="case-card" data-category="services">
+                        <div class="case-header">
+                            <span class="case-tag">Услуги</span>
+                            <span class="case-client">Юридическая компания</span>
+                        </div>
+                        <h3 class="case-title">Стабильный поток заявок на банкротство физлиц</h3>
+                        <div class="case-metrics">
+                            <div class="metric">
+                                <div class="m-val">480 +</div>
+                                <div class="m-lbl">Заявок в месяц</div>
+                            </div>
+                            <div class="metric">
+                                <div class="m-val">7.40 €</div>
+                                <div class="m-lbl">Стоимость лида</div>
+                            </div>
+                            <div class="metric">
+                                <div class="m-val">+140%</div>
+                                <div class="m-lbl">Рост ROI</div>
+                            </div>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>Проблема:</strong> Высокая конкуренция на поиске, ставки за клик доходили до 15
+                                евро, много нецелевого мусорного трафика.</p>
+                            <p><strong>Решение:</strong> Разработали новые посадочные страницы-квизы. В рекламе сделали
+                                упор на точечные минус-слова и настроили отслеживание офлайн-конверсий (CRM передает в
+                                Google только квалифицированные лиды).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <div class="container about-wrapper">
+                <div class="about-visual">
+                    <div class="about-card-retro">
+                        <!-- Фотография Игоря -->
+                        <img src="images/iam.webp" alt="Игорь — SEM специалист" class="about-portrait-img">
+                        <div class="about-badge-floating">
+                            <span>Google Certified</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <span class="about-meta">Ваш надежный партнер</span>
+                    <h2>Привет, я Игорь — SEM специалист</h2>
+                    <p>
+                        Более 10 лет я помогаю бизнесу расти с помощью эффективного контекстного продвижения. Мой подход
+                        далек от стандартных «настроек за 15 минут». Я глубоко погружаюсь в экономику вашего бизнеса:
+                        изучаю юнит-экономику, воронку продаж и маржинальность.
+                    </p>
+                    <p>
+                        Постоянно тестирую новейшие бета-функции систем контекстной рекламы, что позволяет моим клиентам
+                        получать преимущество над конкурентами на аукционе.
+                    </p>
+                    <div class="about-stats-row">
+                        <div class="a-stat">
+                            <strong>10+ лет</strong>
+                            <span>В перформанс маркетинге</span>
+                        </div>
+                        <div class="a-stat">
+                            <strong>>500 000 €</strong>
+                            <span>Управляемого бюджета</span>
+                        </div>
+                        <div class="a-stat">
+                            <strong>60+</strong>
+                            <span>Успешных проектов</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA & FORM SECTION ("MAKE IT YOURS") -->
+        <section class="contact-section" id="contact">
+            <div class="container contact-wrapper">
+                <div class="contact-form-wrap">
+                    <h2>Давайте обсудим ваш проект</h2>
+                    <p class="form-desc">
+                        Заполните форму, и я бесплатно проведу экспресс-аудит ваших текущих рекламных кампаний или
+                        подготовлю персональную стратегию запуска.
+                    </p>
+                    <form id="audit-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="036dbe67-29d3-4d81-91e5-b0d612050267">
+                        <div class="form-group-field">
+                            <input type="text" id="form-name" required placeholder=" ">
+                            <label for="form-name">Ваше имя</label>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="tel" id="form-phone" required placeholder=" ">
+                            <label for="form-phone">Телефон / Telegram</label>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="url" id="form-site" required placeholder=" ">
+                            <label for="form-site">Адрес вашего сайта</label>
+                        </div>
+                        <div class="form-group-field">
+                            <textarea id="form-comment" rows="3" placeholder=" "></textarea>
+                            <label for="form-comment">Опишите ваши задачи (опционально)</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-pill btn-large btn-full">Отправить
+                            заявку</button>
+                    </form>
+                    <div id="form-success" class="form-success-message" style="display: none;">
+                        <span class="success-icon">✓</span>
+                        <h3>Заявка успешно отправлена!</h3>
+                        <p>Я свяжусь с вами в течение 2 часов для обсуждения деталей.</p>
+                    </div>
+                </div>
+
+                <!-- Playful Interactive Shapes Container (Fauna Inspired) -->
+                <div class="interactive-shapes-wrap">
+                    <div class="shapes-intro">
+                        <h3>Соберите свою формулу роста</h3>
+                        <p>Попробуйте навести курсор или подвигать элементы ниже</p>
+                    </div>
+
+                    <div class="canvas-container" id="shapes-canvas-container">
+                        <!-- Custom Interactive SVGs & Canvas shapes -->
+                        <div class="interactive-shape shape-circle" data-speed="1.2"></div>
+                        <div class="interactive-shape shape-pill" data-speed="0.8"></div>
+                        <div class="interactive-shape shape-arch" data-speed="1.5"></div>
+                        <div class="interactive-shape shape-star" data-speed="1.0">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                                    fill="var(--color-gold)" />
+                            </svg>
+                        </div>
+                        <div class="interactive-shape shape-triangle" data-speed="0.5"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#" class="logo">
+                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="18" cy="18" r="18" fill="var(--color-rust)" />
+                        <path d="M12 24V12H15L19 18L23 12H26V24H23V16.5L19.5 21H18.5L15 16.5V24H12Z"
+                            fill="var(--color-bg)" />
+                    </svg>
+                    <span>SEM.LAB</span>
+                </a>
+                <p>Профессиональный SEM & Google Ads маркетинг. Системные решения для окупаемости вашего бизнеса.</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-col">
+                    <h4>Навигация</h4>
+                    <a href="#services">Услуги</a>
+                    <a href="#philosophy">Философия</a>
+                    <a href="#calculator">Калькулятор</a>
+                    <a href="#cases">Кейсы</a>
+                </div>
+                <div class="link-col">
+                    <h4>Контакты</h4>
+                    <a href="mailto:info@semlab.pro">info@semlab.pro</a>
+                    <a href="tel:+4917639729599">+49 (176) 397-29-599</a>
+                    <a href="https://t.me/pilyaorg" target="_blank">Telegram: @pilyaorg</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SEM.LAB. Все права защищены. Разработано с фокусом на визуальное совершенство.</p>
+            <p>Дизайн вдохновлен Fauna Robotics.</p>
+        </div>
+    </footer>
+
+    <!-- FULLSCREEN MODAL OVERLAY -->
+    <div id="contact-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="modal-close" aria-label="Закрыть модальное окно">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+
+            <div class="modal-columns">
+                <!-- Left Column: Contacts -->
+                <div class="modal-contacts">
+                    <div class="modal-contacts-header">
+                        <span class="modal-badge">Связь напрямую</span>
+                        <h2 id="modal-title">Давайте работать вместе</h2>
+                        <p>Или выберите любой удобный способ связи, чтобы задать вопрос напрямую.</p>
+                    </div>
+
+                    <div class="modal-contacts-list">
+                        <a href="mailto:info@semlab.pro" class="modal-contact-item">
+                            <span class="contact-icon-box">✉️</span>
+                            <div class="contact-details">
+                                <span class="contact-label">Напишите на почту</span>
+                                <span class="contact-value">info@semlab.pro</span>
+                            </div>
+                        </a>
+                        <a href="tel:+4917639729599" class="modal-contact-item">
+                            <span class="contact-icon-box">📞</span>
+                            <div class="contact-details">
+                                <span class="contact-label">Позвоните мне</span>
+                                <span class="contact-value">+49 (176) 397-29-599</span>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/4917639729599" target="_blank" class="modal-contact-item">
+                            <span class="contact-icon-box">🟢</span>
+                            <div class="contact-details">
+                                <span class="contact-label">Написать в WhatsApp</span>
+                                <span class="contact-value">+49 (176) 397-29-599</span>
+                            </div>
+                        </a>
+                        <a href="https://t.me/pilyaorg" target="_blank" class="modal-contact-item">
+                            <span class="contact-icon-box">💬</span>
+                            <div class="contact-details">
+                                <span class="contact-label">Telegram</span>
+                                <span class="contact-value">@pilyaorg</span>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Form -->
+                <div class="modal-form-wrap">
+                    <h3>Заполните бриф</h3>
+                    <p class="form-desc">Коротко опишите проект, и я подготовлю аудит или коммерческое предложение.</p>
+
+                    <form id="modal-audit-form" class="contact-form" action="https://api.web3forms.com/submit"
+                        method="POST">
+                        <input type="hidden" name="access_key" value="036dbe67-29d3-4d81-91e5-b0d612050267">
+                        <div class="form-group-field">
+                            <input type="text" id="modal-form-name" required placeholder=" ">
+                            <label for="modal-form-name">Ваше имя</label>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="tel" id="modal-form-phone" required placeholder=" ">
+                            <label for="modal-form-phone">Телефон / Telegram</label>
+                        </div>
+                        <div class="form-group-field">
+                            <input type="url" id="modal-form-site" required placeholder=" ">
+                            <label for="modal-form-site">Адрес вашего сайта</label>
+                        </div>
+                        <div class="form-group-field">
+                            <textarea id="modal-form-comment" rows="3" placeholder=" "></textarea>
+                            <label for="modal-form-comment">Опишите ваши задачи (опционально)</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-pill btn-large btn-full">Отправить
+                            заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast-notification" class="toast-notification" role="alert" aria-live="assertive" aria-hidden="true">
+        <div class="toast-icon">✓</div>
+        <div class="toast-content">
+            <div class="toast-title">Заявка отправлена!</div>
+            <div class="toast-desc">Я свяжусь с вами в течение 2 часов.</div>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
