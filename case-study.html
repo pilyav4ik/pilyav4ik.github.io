@@ -465,7 +465,7 @@
               <h3 class="form-main-heading">Обсудить ваш проект</h3>
               <p class="form-sub-heading">Заполните поля ниже, и я свяжусь с вами в течение рабочего дня.</p>
 
-              <form class="project-form inline-contact-form" novalidate>
+              <form class="project-form inline-contact-form" action="https://formspree.io/f/xrpkewwp" method="POST" novalidate>
                 <div class="form-grid-2">
                   <div class="form-field-group">
                     <label for="case-lead-name" class="field-label">Имя <span class="req">*</span></label>
@@ -535,7 +535,7 @@
                 <span class="field-error-msg privacy-error" aria-live="polite"></span>
 
                 <!-- Honeypot anti-spam field -->
-                <input type="text" name="website_hp" style="display:none !important;" tabindex="-1" autocomplete="off">
+                <input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off">
 
                 <div class="form-submit-row">
                   <button type="submit" class="btn-primary-pill btn-submit-form">Отправить заявку</button>
@@ -708,7 +708,7 @@
         <div class="modal-form-content">
           <h2 id="modal-heading" class="form-main-heading">Обсудить проект</h2>
           <p class="form-sub-heading">Заполните поля ниже, и я свяжусь с вами в течение рабочего дня.</p>
-          <form id="project-contact-form" class="project-form" novalidate>
+          <form id="project-contact-form" class="project-form" action="https://formspree.io/f/xrpkewwp" method="POST" novalidate>
             <div class="form-grid-2">
               <div class="form-field-group">
                 <label for="lead-name" class="field-label">Имя <span class="req">*</span></label>

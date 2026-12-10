@@ -325,7 +325,7 @@ function initContactModal() {
     }
   });
 
-  // Form Validation & AJAX Submission via send.php
+  // Form Validation & AJAX Submission via Formspree
   if (form) {
     setupFormSubmission(form, successBox, modal);
   }
@@ -339,7 +339,7 @@ function initContactModal() {
 }
 
 /**
- * Universal Form Handler sending AJAX to send.php (Laragon / PHP backend)
+ * Universal Form Handler sending AJAX to Formspree (GitHub Pages compatible)
  */
 function setupFormSubmission(form, successBox, scopeElement) {
   if (!form) return;
@@ -405,11 +405,7 @@ function setupFormSubmission(form, successBox, scopeElement) {
 
     try {
       const formData = new FormData(form);
-      const isFileProtocol = window.location.protocol === 'file:';
-      const isExternalOrigin = window.location.hostname !== 'localhost' && window.location.hostname !== 'googleads.test' && window.location.hostname !== '127.0.0.1';
-      const sendEndpoint = (isFileProtocol || isExternalOrigin || (window.location.port !== '' && window.location.port !== '80'))
-        ? 'http://localhost/googleads/send.php'
-        : 'send.php';
+      const sendEndpoint = form.getAttribute('action') || 'https://formspree.io/f/xrpkewwp';
 
       const response = await fetch(sendEndpoint, {
         method: 'POST',
@@ -421,17 +417,18 @@ function setupFormSubmission(form, successBox, scopeElement) {
 
       const result = await response.json().catch(() => null);
 
-      if (response.ok && result && result.success) {
+      if (response.ok) {
         if (successBox) {
-          const successP = successBox.querySelector('p');
-          if (successP && result.message) {
-            successP.textContent = result.message;
-          }
           successBox.hidden = false;
         }
         form.reset();
       } else {
-        const errorMsg = (result && result.error) ? result.error : 'Ошибка отправки. Пожалуйста, проверьте поля.';
+        let errorMsg = 'Ошибка отправки. Пожалуйста, проверьте поля.';
+        if (result && Array.isArray(result.errors) && result.errors.length > 0) {
+          errorMsg = result.errors.map((err) => err.message).join(' ');
+        } else if (result && result.error) {
+          errorMsg = result.error;
+        }
         if (privacyErr) {
           privacyErr.textContent = errorMsg;
         } else {
@@ -441,7 +438,7 @@ function setupFormSubmission(form, successBox, scopeElement) {
     } catch (err) {
       console.error('Submission error:', err);
       if (privacyErr) {
-        privacyErr.textContent = 'Ошибка соединения. Убедитесь, что сервер Laragon запущен (http://localhost/googleads/).';
+        privacyErr.textContent = 'Ошибка соединения. Пожалуйста, проверьте подключение к интернету и попробуйте снова.';
       }
     } finally {
       if (submitBtn) {
